@@ -1,0 +1,10 @@
+- tag: plugins
+  label: Plugins
+  icon: plug
+- tag: api
+  label: API
+  icon: server
+- tag: code
+  label: Code
+  icon: code
+
