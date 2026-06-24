@@ -28,25 +28,25 @@ This is a demo draft based on Framer's public developer documentation and brand 
   <td><h3><i class="fa-plug" style="color:$primary;">:plug:</i></h3></td>
   <td><strong>Build a plugin</strong></td>
   <td>Create small apps that interact with the editor, canvas, CMS, assets, and published site data.</td>
-  <td><a href="https://app.gitbook.com/s/XSPACE_PLUGINS/">plugins</a></td>
+  <td><a href="https://app.gitbook.com/s/w7RJqT3BJ3lm0G7XbLLc/">plugins</a></td>
 </tr>
 <tr>
   <td><h3><i class="fa-server" style="color:$primary;">:server:</i></h3></td>
   <td><strong>Automate with the Server API</strong></td>
   <td>Sync CMS content and publish changes from external systems and back-office workflows.</td>
-  <td><a href="https://app.gitbook.com/s/XSPACE_SERVER_API/">server-api</a></td>
+  <td><a href="https://app.gitbook.com/s/JUVcLjcGU7vPDCO4Yiky/">server-api</a></td>
 </tr>
 <tr>
   <td><h3><i class="fa-code" style="color:$primary;">:code:</i></h3></td>
   <td><strong>Extend the canvas with code</strong></td>
   <td>Use Fetch, React code components, and overrides when visual controls need custom behavior.</td>
-  <td><a href="https://app.gitbook.com/s/XSPACE_CODE_EXTENSIONS/">code-extensions</a></td>
+  <td><a href="https://app.gitbook.com/s/itmihpS32RnvbELRMSDk/">code-extensions</a></td>
 </tr>
 <tr>
   <td><h3><i class="fa-clock-rotate-left" style="color:$primary;">:clock-rotate-left:</i></h3></td>
   <td><strong>Track changes</strong></td>
   <td>Follow platform updates and API changes in a timeline that is easier to scan and subscribe to.</td>
-  <td><a href="https://app.gitbook.com/s/XSPACE_UPDATES/">updates</a></td>
+  <td><a href="https://app.gitbook.com/s/rxGeVagYeaYhQIR9Di5b/">updates</a></td>
 </tr>
 </tbody></table>
 
